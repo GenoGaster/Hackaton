@@ -2,10 +2,6 @@ using System;
 
 class Program
 {
-    static void Main()
-    {
-        int A = 1, B = 5;
-        int C = 3, D = 7;
 
         PrintIntersection(A, B, C, D);
     
