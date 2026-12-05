@@ -1,9 +1,5 @@
 using System;
 
-class Program
-{
-
-        PrintIntersection(A, B, C, D);
     
 
     static void PrintIntersection(int A, int B, int C, int D)
